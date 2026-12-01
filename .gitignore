@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# HITRAN line lists: large and re-downloadable (python -m atmtrans.hitran_fetch)
+data/lines_*.npz
+data/*.data
+data/*.header
+
+# regenerable outputs
+*.svg
+overlap_check.png

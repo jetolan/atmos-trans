@@ -1,0 +1,14 @@
+name: atmos_trans
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - astropy
+  - pyproj
+  - pip
+  - pip:
+      - hitran-api
+      - itur
